@@ -1,8 +1,8 @@
 {
-  "trained_at_utc": "2026-11-28T22:19:00.282505+00:00",
-  "n_train_rows": 10331,
-  "n_holdout_rows": 1824,
-  "n_history_rows": 12275,
+  "trained_at_utc": "2026-11-29T22:19:56.306400+00:00",
+  "n_train_rows": 10433,
+  "n_holdout_rows": 1842,
+  "n_history_rows": 12395,
   "horizons": [
     1,
     2,
@@ -29,9 +29,9 @@
     23,
     24
   ],
-  "holdout_mae": 7.8761237179047745,
-  "persistence_mae": 5.427547544706217,
-  "previous_holdout_mae": 8.034721521673362,
+  "holdout_mae": 7.236822997527712,
+  "persistence_mae": 5.239393087946052,
+  "previous_holdout_mae": 7.6786837489547395,
   "accepted": true,
   "beats_persistence": false
 }
