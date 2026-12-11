@@ -1,10 +1,10 @@
 {
   "accepted": true,
   "meta": {
-    "trained_at_utc": "2026-12-10T05:59:54.118687+00:00",
-    "n_train_rows": 11475,
-    "n_holdout_rows": 2025,
-    "n_history_rows": 13620,
+    "trained_at_utc": "2026-12-11T07:52:20.480880+00:00",
+    "n_train_rows": 11585,
+    "n_holdout_rows": 2045,
+    "n_history_rows": 13750,
     "horizons": [
       1,
       2,
@@ -31,9 +31,9 @@
       23,
       24
     ],
-    "holdout_mae": 4.498162613757561,
-    "persistence_mae": 4.997622080679405,
-    "previous_holdout_mae": 4.6744018880944465,
+    "holdout_mae": 4.45029888031003,
+    "persistence_mae": 5.06437578814628,
+    "previous_holdout_mae": 4.5115226021195385,
     "accepted": true,
     "beats_persistence": true
   }
